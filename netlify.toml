@@ -74,19 +74,15 @@
   status = 301
 
 # Retired county stubs (and old no-slash / .html URLs) → areas hub
+# Meath now has its own page (9 Dec 2026): old no-slash / .html URLs → /areas/meath/
 [[redirects]]
   from = "/areas/meath"
-  to = "/areas/"
-  status = 301
-
-[[redirects]]
-  from = "/areas/meath/"
-  to = "/areas/"
+  to = "/areas/meath/"
   status = 301
 
 [[redirects]]
   from = "/areas/meath.html"
-  to = "/areas/"
+  to = "/areas/meath/"
   status = 301
 
 [[redirects]]
